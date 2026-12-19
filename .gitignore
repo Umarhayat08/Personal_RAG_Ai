@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets & local data
+.env
+chroma_db/
+data/
+
+# IDE / OS
+.vscode/
+.DS_Store
