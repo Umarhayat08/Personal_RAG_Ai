@@ -2,7 +2,7 @@
 Personal RAG Assistant web app built with Python, Streamlit, ChromaDB, SentenceTransformers, and Gemini API for grounded Q&amp;A with citations over PDF, TXT, and MD files.
 # Personal RAG Assistant
 
-A zero-cost, lightweight Retrieval-Augmented Generation (RAG) web application for asking grounded questions over local PDF, TXT, and Markdown documents with source and page citations.
+A zero-cost, lightweight Retrieval-Augmented Generation (RAG) ai application for asking grounded questions over local PDF, TXT, and Markdown documents with source and page citations.
 
 ## Overview
 
